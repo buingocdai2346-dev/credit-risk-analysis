@@ -1,0 +1,7 @@
+data/raw/
+data/processed/
+*.csv
+!data/sample/*.csv
+~$*
+.ipynb_checkpoints/
+__pycache__/
