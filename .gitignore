@@ -1,7 +1,29 @@
+# Data
 data/raw/
 data/processed/
 *.csv
 !data/sample/*.csv
-~$*
-.ipynb_checkpoints/
+
+# Python & Jupyter
 __pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Security
+.env
+.env.*
+!.env.example
+
+# SQL Server
+*.mdf
+*.ldf
+*.bak
+
+# Temporary files
+*.pbix.tmp
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
